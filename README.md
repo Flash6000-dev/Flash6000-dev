@@ -31,10 +31,35 @@ that they're honest and they work. The code is written by AI agents (Claude and 
 
 ## How I work
 
-- **AI-built, human-directed.** I'm not a traditional programmer. My skills are product decisions, research rigour, design taste and
-  supervising agents.
-- **Designed, not templated.** My portfolio site is built around one idea drawn from its subject, not a stock template. It's the best
-  single example of how I work: I set the direction, the agents build, and I review and push back until it's right.
-- **Honest results.** If an idea doesn't work, the write-up says so.
-- **Nothing sensitive in public.** Client work appears only with permission. Anything about markets is for learning: paper only, not
-  investment advice.
+## ⚙️ How I Work
+
+I'm an MBA (FinTech & AI) student at LPU and co-founder of **CATSOL**. I don't come from a traditional CS background. I think in business problems first and code second, and I use AI agents to close the gap between idea and working product.
+
+**🧠 Agent-first building**
+- I build through **ORCA**, an agentic dev environment where several AI agents run in parallel and an overseer AI coordinates them.
+- Claude models usually act as the *manager* and *worker*. I bring in **Codex, OpenCode and Antigravity** for specific tasks.
+- Before I build anything, I run a **ThinkTank**: agents brainstorm and challenge each other's ideas before any code gets written.
+
+**🔁 My loop**
+1. **Problem → user**: what's the real pain, and who has it?
+2. **Rules-based prototype first**: get something simple and predictable working.
+3. **Layer in the LLM**: add intelligence only where it clearly beats rules.
+4. **Human-in-the-loop**: for anything risky (like money), the AI proposes and I approve.
+5. **Test demand early**: put it in front of real people before polishing.
+
+**📌 Principles**
+- Original designs over copying competitors' ideas
+- Ship small, iterate fast
+- AI should *teach* the user, not just hand out answers
+- Run things locally where possible and don't lock into one paid tool
+
+**🛠️ Currently building**
+- **CATSOL**: a registered startup, currently in pilot field trials
+- **Opulace**: an AI trading coach for Zerodha that gives buy/sell/hold calls, sets stop-losses and only executes after approval
+- **Opportunity Intelligence Platform**: my lead-generation scraper, evolving into a business-opportunity engine
+
+
+**🤝 Working with me**
+- Async-friendly: I'm balancing an MBA and a startup
+- I like clear problem statements more than long specs
+- Happy to collaborate on FinTech, AI agents or any other curious ideas
