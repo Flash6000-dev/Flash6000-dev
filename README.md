@@ -1,4 +1,4 @@
-# Hi, I'm Sreekanth 👋
+# Hi, I'm Sreekanth Harish
 
 **I build websites, research tools and automation by directing AI agents.**  
 I'm the Co-founder of **Catalyst Solutions (CATSOL)**. I decide what gets built and why, write the briefs, review the results and check
